@@ -34,7 +34,7 @@ function parseDataFile(filePath, defaults) {
     // `fs.readFileSync` will return a JSON string which we then parse into a Javascript object
     try {
         return JSON.parse(fs.readFileSync(filePath));
-    } catch(error) {
+    } catch {
         // if there was some kind of error, return the passed in defaults instead.
         return defaults;
     }
